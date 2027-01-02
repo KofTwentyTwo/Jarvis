@@ -24,7 +24,7 @@ settings:
     Debug:
       ONLY_ACTIVE_ARCH: YES
     Release:
-      DEVELOPMENT_TEAM: 7UC2HETAN9
+      DEVELOPMENT_TEAM: UC9R3P8ZUU
 packages:
   Keychain:
     path: packages/Keychain
@@ -151,7 +151,7 @@ targets:
           # actually launches from Xcode's Run scheme (⌘R).
           SWIFT_ENABLE_DEBUG_DYLIB: NO
         Release:
-          DEVELOPMENT_TEAM: 7UC2HETAN9
+          DEVELOPMENT_TEAM: UC9R3P8ZUU
           CODE_SIGNING_ALLOWED: NO
           CODE_SIGNING_REQUIRED: NO
           CODE_SIGN_ENTITLEMENTS: App/Jarvis.Release.entitlements
@@ -523,7 +523,7 @@ targets:
           ENABLE_HARDENED_RUNTIME: NO
           OTHER_CODE_SIGN_FLAGS: ""
         Release:
-          DEVELOPMENT_TEAM: 7UC2HETAN9
+          DEVELOPMENT_TEAM: UC9R3P8ZUU
           CODE_SIGNING_ALLOWED: NO
           CODE_SIGNING_REQUIRED: NO
     dependencies:
@@ -564,7 +564,7 @@ targets:
           ENABLE_HARDENED_RUNTIME: NO
           OTHER_CODE_SIGN_FLAGS: ""
         Release:
-          DEVELOPMENT_TEAM: 7UC2HETAN9
+          DEVELOPMENT_TEAM: UC9R3P8ZUU
           CODE_SIGNING_ALLOWED: NO
           CODE_SIGNING_REQUIRED: NO
     dependencies:
@@ -618,7 +618,7 @@ targets:
           ENABLE_HARDENED_RUNTIME: NO
           OTHER_CODE_SIGN_FLAGS: ""
         Release:
-          DEVELOPMENT_TEAM: 7UC2HETAN9
+          DEVELOPMENT_TEAM: UC9R3P8ZUU
           CODE_SIGNING_ALLOWED: NO
           CODE_SIGNING_REQUIRED: NO
     dependencies:

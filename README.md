@@ -313,3 +313,8 @@ load-bearing dependencies:
 - [`yams`](https://github.com/jpsim/Yams) — YAML config parsing.
 
 The full dependency graph lives in each package's `Package.resolved`.
+
+## Apple signing
+
+Build and test on Grogu. Use team `UC9R3P8ZUU` for approved releases there.
+Check the speech entitlement and all nested helper signatures before distribution.
